@@ -9,3 +9,6 @@ title: "Discount Door Service guides"
 - [How to Troubleshoot a Garage Door That Won't Close All the Way](how-to-troubleshoot-a-garage-door-that-won-t-close-all-the-w.html)
 - [Garage Door Making a Grinding Noise When Opening, Is It the Opener or the Door?](garage-door-making-a-grinding-noise-when-opening-is-it-the-o.html)
 - [How to Tell If a Garage Door Cable Is Frayed Using a Visual Checklist](how-to-tell-if-a-garage-door-cable-is-frayed-using-a-visual.html)
+
+- [How to Troubleshoot a Garage Door That Opens Then Closes by Itself](how-to-troubleshoot-a-garage-door-that-opens-then-closes-by.html)
+- [What to Do If Your Garage Door Is Stuck Closed, a Symptom Checklist](what-to-do-if-your-garage-door-is-stuck-closed-a-symptom-che.html)
